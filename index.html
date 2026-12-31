@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#feffaf">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Convite para o chá de panela de Stefany e Pedro.">
+  <title>Chá de Panela — Stefany &amp; Pedro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Questrial&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cha-de-panela.css?v=20261230-1">
+</head>
+<body>
+  <nav aria-label="Navegação principal">
+    <details id="menu">
+      <summary aria-label="Menu"><i></i><i></i><i></i></summary>
+      <div>
+        <a href="#convite">Convite</a>
+        <a href="#local">Local</a>
+        <a href="#presentes">Presentes</a>
+        <a href="#rsvp">Presença</a>
+      </div>
+    </details>
+  </nav>
+
+  <header>
+    <h1>
+      <img class="arco" src="assets/cha/t-cha.svg" alt="Chá de panela">
+      <img class="nomes" src="assets/cha/nomes.svg" alt="Stefany &amp; Pedro">
+    </h1>
+    <img class="cena" src="assets/cha/cena.svg" alt="Stefany e Pedro de carro na estradinha que leva à casa nova, com latinhas penduradas no para-choque">
+  </header>
+
+  <main>
+    <section id="convite" class="faixa">
+      <h2><img src="assets/cha/t-vem.svg" alt="Vem celebrar!"></h2>
+      <img class="desenho largo" src="assets/cha/pombas.svg" alt="">
+      <p>Vem aí o nosso chá de panela, e queremos você lá!</p>
+      <p class="data"><time datetime="2027-02-06T16:00:00-03:00">06 . 02 . 27</time></p>
+      <p class="dia">Sábado, às 16h</p>
+      <button class="botao" type="button" id="calendar-button">Salvar na agenda</button>
+    </section>
+
+    <section id="local">
+      <h2><img src="assets/cha/t-local.svg" alt="Onde vai ser"></h2>
+      <img class="desenho" src="assets/cha/mapa.svg" alt="">
+      <p><strong>Condomínio Clube Vista do Balneário</strong></p>
+      <p>Salão de festas<br>R. da Tangerina, 134<br>Balneário de Carapebus, Serra - ES<br>CEP 29164-852</p>
+      <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Condom%C3%ADnio%20Clube%20Vista%20do%20Balne%C3%A1rio%2C%20R.%20da%20Tangerina%2C%20134%20-%20Balne%C3%A1rio%20de%20Carapebus%2C%20Serra%20-%20ES%2C%2029164-852" target="_blank" rel="noopener">Abrir rota no mapa</a>
+    </section>
+
+    <section id="presentes" class="faixa">
+      <h2><img src="assets/cha/t-presentes.svg" alt="Lista de presentes"></h2>
+      <img class="desenho" src="assets/cha/chaveiro.svg" alt="" loading="lazy">
+      <div id="container-presentes" aria-live="polite"></div>
+    </section>
+
+    <section id="rsvp">
+      <h2><img src="assets/cha/t-presenca.svg" alt="Você vem?"></h2>
+      <img class="desenho chave" src="assets/cha/chave.svg" alt="" loading="lazy">
+      <p>Vai ter um lugar guardado para você.</p>
+      <form id="shower-rsvp-form">
+        <label for="shower-rsvp-name">Nome e sobrenome</label>
+        <div class="guest-name-field">
+          <input id="shower-rsvp-name" name="name" type="text" autocomplete="off" maxlength="120" required placeholder="Como está no convite" aria-describedby="shower-rsvp-guest-limit" aria-controls="shower-guest-suggestions" aria-expanded="false" role="combobox" aria-autocomplete="list">
+          <input id="shower-rsvp-guest-id" name="guest_id" type="hidden">
+          <div id="shower-guest-suggestions" role="listbox" aria-label="Nomes encontrados" hidden></div>
+        </div>
+        <small id="shower-rsvp-guest-limit" aria-live="polite">Digite pelo menos 3 letras e selecione seu nome.</small>
+        <fieldset>
+          <legend>Você estará com a gente?</legend>
+          <label><input type="radio" name="attendance" value="sim" required><span>Sim, eu vou!</span></label>
+          <label><input type="radio" name="attendance" value="nao"><span>Não poderei ir</span></label>
+        </fieldset>
+        <div id="shower-guest-count-field" hidden>
+          <label for="shower-guest-count">Quantas pessoas irão?</label>
+          <input id="shower-guest-count" name="guest_count" type="number" inputmode="numeric" min="1" max="1" value="1">
+        </div>
+        <input class="honeypot" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="botao cheio" type="submit">Enviar confirmação</button>
+        <p id="shower-rsvp-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <img class="casa" src="assets/cha/casa.svg" alt="" loading="lazy">
+    <div>
+      <img src="assets/cha/monograma.svg" alt="Monograma de Stefany e Pedro" loading="lazy">
+      <p>Agora só falta você!</p>
+    </div>
+  </footer>
+
+  <script src="cha-de-panela.js?v=20261230-1"></script>
+</body>
+</html>
