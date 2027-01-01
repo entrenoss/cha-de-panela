@@ -1,4 +1,4 @@
-:root{--claro:#f8edc4;--escuro:#2f3d26;--faixa:#5c7437;--destaque:#5c7437;--cor:var(--escuro);--fundo:var(--claro);color-scheme:light}
+:root{--claro:#feffaf;--escuro:#78a2d2;--faixa:#78a2d2;--destaque:#78a2d2;--cor:var(--escuro);--fundo:var(--claro);color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
@@ -44,7 +44,7 @@ section{padding:64px 28px}
 header{padding-bottom:36px}
 main .botao:not(.faixa *){--cor:var(--destaque)}
 .dia{color:var(--destaque);font-size:21px}
-.faixa{--cor:#fbf9f8;--fundo:var(--faixa);background:var(--fundo);color:var(--cor)}
+.faixa{--cor:#feffaf;--fundo:var(--faixa);background:var(--fundo);color:var(--cor)}
 h2 img{height:62px;margin:auto}
 section p{max-width:34ch;margin:0 auto 20px}
 .desenho{width:210px;margin:18px auto 26px}
@@ -109,9 +109,9 @@ footer p{margin:0;font-size:22px}
 .capa .titulo{animation:surgir .8s .25s ease-out both,embalar 4s 1.4s ease-in-out infinite}
 .capa p{animation:surgir .8s .5s ease-out both}
 @keyframes clarear{from{opacity:0}}
-[src$="pombas.svg"]{animation:voar 2.2s ease-in-out infinite alternate}
+[src*="pombas.svg"]{animation:voar 2.2s ease-in-out infinite alternate}
 [src*="chaveiro"],.chave{transform-origin:50% 0;animation:balancar 2s ease-in-out infinite alternate}
-[src$="mapa.svg"]{animation:voar 1.8s ease-in-out infinite alternate}
+[src*="mapa.svg"]{animation:voar 1.8s ease-in-out infinite alternate}
 .oculto{opacity:0;translate:0 32px}
 .revelar{transition:opacity .7s ease-out,translate .7s ease-out}
 .botao{transition:background .2s,color .2s,scale .15s}
